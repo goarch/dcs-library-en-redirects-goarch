@@ -355,11 +355,11 @@ meMA.Ode9C1T.melody = me.m03.d17_en_US_andronache.meMA.Ode9C1T.melody
 meMA.Ode9C1T.incipit = me.m03.d17_en_US_andronache.meMA.Ode9C1T.incipit
 meMA.Ode9C1T.text = me.m03.d17_en_US_andronache.meMA.Ode9C1T.text
 
-meMA.Exaposteilarion1.mode = me.m03.d17_en_US_dedes.meMA.Exaposteilarion1.mode
-meMA.Exaposteilarion1.greekmelody = me.m03.d17_en_US_dedes.meMA.Exaposteilarion1.greekmelody
-meMA.Exaposteilarion1.melody = me.m03.d17_en_US_dedes.meMA.Exaposteilarion1.melody
-meMA.Exaposteilarion1.incipit = me.m03.d17_en_US_dedes.meMA.Exaposteilarion1.incipit
-meMA.Exaposteilarion1.text = me.m03.d17_en_US_dedes.meMA.Exaposteilarion1.text
+meMA.Exaposteilarion1.mode = me.m03.d17_en_US_goadedes.meMA.Exaposteilarion1.mode
+meMA.Exaposteilarion1.greekmelody = me.m03.d17_en_US_goadedes.meMA.Exaposteilarion1.greekmelody
+meMA.Exaposteilarion1.melody = me.m03.d17_en_US_goadedes.meMA.Exaposteilarion1.melody
+meMA.Exaposteilarion1.incipit = me.m03.d17_en_US_goadedes.meMA.Exaposteilarion1.incipit
+meMA.Exaposteilarion1.text = me.m03.d17_en_US_goadedes.meMA.Exaposteilarion1.text
 
 //added Theotokion:
 meMA.ExapTheotokion.mode = me.m03.d17_en_US_dedes.meMA.ExapTheotokion.mode
