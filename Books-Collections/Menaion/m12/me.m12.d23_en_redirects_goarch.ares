@@ -88,11 +88,11 @@ meVE.AposGlory.melody = me.m12.d23_en_US_dedes.meVE.AposGlory.melody
 meVE.AposGlory.incipit = me.m12.d23_en_US_dedes.meVE.AposGlory.incipit
 meVE.AposGlory.text = me.m12.d23_en_US_dedes.meVE.AposGlory.text
 
-meVE.AposBoth.poet = me.m12.d23_en_US_dedes.meVE.AposBoth.poet
-meVE.AposBoth.mode = me.m12.d23_en_US_dedes.meVE.AposBoth.mode
-meVE.AposBoth.melody = me.m12.d23_en_US_oca.meVE.AposBoth.melody
-meVE.AposBoth.incipit = me.m12.d23_en_US_oca.meVE.AposBoth.incipit
-meVE.AposBoth.text = me.m12.d23_en_US_oca.meVE.AposBoth.text
+meVE.AposBoth.poet = me.m12.d23_en_US_goadedes.meVE.AposBoth.poet
+meVE.AposBoth.mode = me.m12.d23_en_US_goadedes.meVE.AposBoth.mode
+meVE.AposBoth.melody = me.m12.d23_en_US_goadedes.meVE.AposBoth.melody
+meVE.AposBoth.incipit = me.m12.d23_en_US_goadedes.meVE.AposBoth.incipit
+meVE.AposBoth.text = me.m12.d23_en_US_goadedes.meVE.AposBoth.text
 
 meVE.Apolytikion1.mode = me.m12.d23_en_US_dedes.meVE.Apolytikion1.mode
 meVE.Apolytikion1.greekmelody = me.m12.d23_en_US_dedes.meVE.Apolytikion1.greekmelody
@@ -100,11 +100,11 @@ meVE.Apolytikion1.melody = me.m12.d23_en_US_dedes.meVE.Apolytikion1.melody
 meVE.Apolytikion1.incipit = me.m12.d23_en_US_dedes.meVE.Apolytikion1.incipit
 meVE.Apolytikion1.text = me.m12.d23_en_US_dedes.meVE.Apolytikion1.text
 
-meVE.Apolytikion2.mode = me.m12.d23_en_US_dedes.meVE.Apolytikion2.mode
-meVE.Apolytikion2.greekmelody = me.m12.d23_en_US_oca.meVE.Apolytikion2.greekmelody
-meVE.Apolytikion2.melody = me.m12.d23_en_US_oca.meVE.Apolytikion2.melody
-meVE.Apolytikion2.incipit = me.m12.d23_en_US_oca.meVE.Apolytikion2.incipit
-meVE.Apolytikion2.text = me.m12.d23_en_US_oca.meVE.Apolytikion2.text
+meVE.Apolytikion2.mode = me.m12.d23_en_US_goadedes.meVE.Apolytikion2.mode
+meVE.Apolytikion2.greekmelody = me.m12.d23_en_US_goadedes.meVE.Apolytikion2.greekmelody
+meVE.Apolytikion2.melody = me.m12.d23_en_US_goadedes.meVE.Apolytikion2.melody
+meVE.Apolytikion2.incipit = me.m12.d23_en_US_goadedes.meVE.Apolytikion2.incipit
+meVE.Apolytikion2.text = me.m12.d23_en_US_goadedes.meVE.Apolytikion2.text
 
 meVE.Apolytikion3ger.poet = me.m12.d23_en_US_dedes.meVE.Apolytikion3ger.poet
 meVE.Apolytikion3ger.mode = me.m12.d23_en_US_dedes.meVE.Apolytikion3ger.mode
@@ -1009,11 +1009,11 @@ meMA.AposGlory.melody = me.m12.d23_en_US_dedes.meMA.AposGlory.melody
 meMA.AposGlory.incipit = me.m12.d23_en_US_dedes.meMA.AposGlory.incipit
 meMA.AposGlory.text = me.m12.d23_en_US_dedes.meMA.AposGlory.text
 
-meMA.AposBoth.poet = me.m12.d23_en_US_dedes.meMA.AposBoth.poet
-meMA.AposBoth.mode = me.m12.d23_en_US_dedes.meMA.AposBoth.mode
-meMA.AposBoth.melody = me.m12.d23_en_US_oca.meMA.AposBoth.melody
-meMA.AposBoth.incipit = me.m12.d23_en_US_oca.meMA.AposBoth.incipit
-meMA.AposBoth.text = me.m12.d23_en_US_oca.meMA.AposBoth.text
+meMA.AposBoth.poet = me.m12.d23_en_US_goadedes.meMA.AposBoth.poet
+meMA.AposBoth.mode = me.m12.d23_en_US_goadedes.meMA.AposBoth.mode
+meMA.AposBoth.melody = me.m12.d23_en_US_goadedes.meMA.AposBoth.melody
+meMA.AposBoth.incipit = me.m12.d23_en_US_goadedes.meMA.AposBoth.incipit
+meMA.AposBoth.text = me.m12.d23_en_US_goadedes.meMA.AposBoth.text
 
 meLI.Kontakion1.mode = me.m12.d23_en_US_dedes.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m12.d23_en_US_oca.meMA.Kontakion1.greekmelody
