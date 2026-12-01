@@ -382,10 +382,10 @@ meMA.ExapTheotokion.text = me.m01.d29_en_US_dedes.meMA.ExapTheotokion.text
 
 meMA.MM.Ve1234as5678.text = me.m01.d29_en_US_dedes.meMA.MM.Ve1234as5678.text
 
-meMA.AposGlory.mode = me.m01.d29_en_US_dedes.meMA.AposGlory.mode
-meMA.AposGlory.melody = me.m01.d29_en_US_dedes.meMA.AposGlory.melody
-meMA.AposGlory.incipit = me.m01.d29_en_US_oca.meMA.AposGlory.incipit
-meMA.AposGlory.text = me.m01.d29_en_US_oca.meMA.AposGlory.text
+meMA.AposGlory.mode = me.m01.d29_en_US_goadedes.meMA.AposGlory.mode
+meMA.AposGlory.melody = me.m01.d29_en_US_goadedes.meMA.AposGlory.melody
+meMA.AposGlory.incipit = me.m01.d29_en_US_goadedes.meMA.AposGlory.incipit
+meMA.AposGlory.text = me.m01.d29_en_US_goadedes.meMA.AposGlory.text
 
 meMA.AposTheotokion.mode = me.m01.d29_en_US_dedes.meMA.AposTheotokion.mode
 meMA.AposTheotokion.greekmelody = me.m01.d29_en_US_dedes.meMA.AposTheotokion.greekmelody

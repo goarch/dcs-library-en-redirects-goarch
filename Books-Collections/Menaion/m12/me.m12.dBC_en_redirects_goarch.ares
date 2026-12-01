@@ -68,10 +68,10 @@ meVE.LityGlory.melody = me.m12.dBC_en_US_goadedes.meVE.LityGlory.melody
 meVE.LityGlory.incipit = me.m12.dBC_en_US_goadedes.meVE.LityGlory.incipit
 meVE.LityGlory.text = me.m12.dBC_en_US_goadedes.meVE.LityGlory.text
 
-meVE.LityBoth.mode = me.m12.dBC_en_US_dedes.meVE.LityBoth.mode
-meVE.LityBoth.melody = me.m12.dBC_en_US_oca.meVE.LityBoth.melody
-meVE.LityBoth.incipit = me.m12.dBC_en_US_oca.meVE.LityBoth.incipit
-meVE.LityBoth.text = me.m12.dBC_en_US_oca.meVE.LityBoth.text
+meVE.LityBoth.mode = me.m12.dBC_en_US_goadedes.meVE.LityBoth.mode
+meVE.LityBoth.melody = me.m12.dBC_en_US_goadedes.meVE.LityBoth.melody
+meVE.LityBoth.incipit = me.m12.dBC_en_US_goadedes.meVE.LityBoth.incipit
+meVE.LityBoth.text = me.m12.dBC_en_US_goadedes.meVE.LityBoth.text
 
 meVE.AposGlory.poet = me.m12.dBC_en_US_dedes.meVE.AposGlory.poet
 meVE.AposGlory.mode = me.m12.dBC_en_US_dedes.meVE.AposGlory.mode
