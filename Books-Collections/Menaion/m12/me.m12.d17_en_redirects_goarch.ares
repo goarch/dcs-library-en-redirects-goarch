@@ -571,10 +571,10 @@ meMA.AposGlory.melody = me.m12.d17_en_US_dedes.meMA.AposGlory.melody
 meMA.AposGlory.incipit = me.m12.d17_en_US_dedes.meMA.AposGlory.incipit
 meMA.AposGlory.text = me.m12.d17_en_US_dedes.meMA.AposGlory.text
 
-meMA.AposBoth.mode = me.m12.d17_en_US_dedes.meMA.AposBoth.mode
-meMA.AposBoth.melody = me.m12.d17_en_US_oca.meMA.AposBoth.melody
-meMA.AposBoth.incipit = me.m12.d17_en_US_oca.meMA.AposBoth.incipit
-meMA.AposBoth.text = me.m12.d17_en_US_oca.meMA.AposBoth.text
+meMA.AposBoth.mode = me.m12.d17_en_US_goadedes.meMA.AposBoth.mode
+meMA.AposBoth.melody = me.m12.d17_en_US_goadedes.meMA.AposBoth.melody
+meMA.AposBoth.incipit = me.m12.d17_en_US_goadedes.meMA.AposBoth.incipit
+meMA.AposBoth.text = me.m12.d17_en_US_goadedes.meMA.AposBoth.text
 
 meLI.Kontakion1.mode = me.m12.d17_en_US_dedes.meMA.Kontakion1.mode
 meLI.Kontakion1.greekmelody = me.m12.d17_en_US_dedes.meMA.Kontakion1.greekmelody
