@@ -57,11 +57,11 @@ meVE.Stichera06.melody = me.m01.d10_en_US_dedes.meVE.Stichera06.melody
 meVE.Stichera06.incipit = me.m01.d10_en_US_dedes.meVE.Stichera06.incipit
 meVE.Stichera06.text = me.m01.d10_en_US_dedes.meVE.Stichera06.text
 
-meVE.SticGlory.poet = me.m01.d10_en_US_dedes.meVE.SticGlory.poet
-meVE.SticGlory.mode = me.m01.d10_en_US_dedes.meVE.SticGlory.mode
-meVE.SticGlory.melody = me.m01.d10_en_US_dedes.meVE.SticGlory.melody
-meVE.SticGlory.incipit = me.m01.d10_en_US_oca.meVE.SticGlory.incipit
-meVE.SticGlory.text = me.m01.d10_en_US_oca.meVE.SticGlory.text
+meVE.SticGlory.poet = me.m01.d10_en_US_goadedes.meVE.SticGlory.poet
+meVE.SticGlory.mode = me.m01.d10_en_US_goadedes.meVE.SticGlory.mode
+meVE.SticGlory.melody = me.m01.d10_en_US_goadedes.meVE.SticGlory.melody
+meVE.SticGlory.incipit = me.m01.d10_en_US_goadedes.meVE.SticGlory.incipit
+meVE.SticGlory.text = me.m01.d10_en_US_goadedes.meVE.SticGlory.text
 
 meVE.SticBoth.poet = me.m01.d10_en_US_dedes.meVE.SticBoth.poet
 meVE.SticBoth.mode = me.m01.d10_en_US_mlgs.meVE.SticBoth.mode
@@ -85,11 +85,11 @@ meVE.Aposticha3.melody = me.m01.d10_en_US_goadedes.meVE.Aposticha3.melody
 meVE.Aposticha3.incipit = me.m01.d10_en_US_goadedes.meVE.Aposticha3.incipit
 meVE.Aposticha3.text = me.m01.d10_en_US_goadedes.meVE.Aposticha3.text
 
-meVE.AposGlory.poet = me.m01.d10_en_US_dedes.meVE.AposGlory.poet
-meVE.AposGlory.mode = me.m01.d10_en_US_dedes.meVE.AposGlory.mode
-meVE.AposGlory.melody = me.m01.d10_en_US_dedes.meVE.AposGlory.melody
-meVE.AposGlory.incipit = me.m01.d10_en_US_oca.meVE.AposGlory.incipit
-meVE.AposGlory.text = me.m01.d10_en_US_oca.meVE.AposGlory.text
+meVE.AposGlory.poet = me.m01.d10_en_US_goadedes.meVE.AposGlory.poet
+meVE.AposGlory.mode = me.m01.d10_en_US_goadedes.meVE.AposGlory.mode
+meVE.AposGlory.melody = me.m01.d10_en_US_goadedes.meVE.AposGlory.melody
+meVE.AposGlory.incipit = me.m01.d10_en_US_goadedes.meVE.AposGlory.incipit
+meVE.AposGlory.text = me.m01.d10_en_US_goadedes.meVE.AposGlory.text
 
 meVE.AposBoth.poet = me.m01.d10_en_US_dedes.meVE.AposBoth.poet
 meVE.AposBoth.mode = me.m01.d10_en_US_mlgs.meVE.AposBoth.mode
@@ -592,11 +592,11 @@ meMA.Aposticha3.melody = me.m01.d10_en_US_goadedes.meMA.Aposticha3.melody
 meMA.Aposticha3.incipit = me.m01.d10_en_US_goadedes.meMA.Aposticha3.incipit
 meMA.Aposticha3.text = me.m01.d10_en_US_goadedes.meMA.Aposticha3.text
 
-meMA.AposGlory.poet = me.m01.d10_en_US_dedes.meMA.AposGlory.poet
-meMA.AposGlory.mode = me.m01.d10_en_US_dedes.meMA.AposGlory.mode
-meMA.AposGlory.melody = me.m01.d10_en_US_dedes.meMA.AposGlory.melody
-meMA.AposGlory.incipit = me.m01.d10_en_US_oca.meMA.AposGlory.incipit
-meMA.AposGlory.text = me.m01.d10_en_US_oca.meMA.AposGlory.text
+meMA.AposGlory.poet = me.m01.d10_en_US_goadedes.meMA.AposGlory.poet
+meMA.AposGlory.mode = me.m01.d10_en_US_goadedes.meMA.AposGlory.mode
+meMA.AposGlory.melody = me.m01.d10_en_US_goadedes.meMA.AposGlory.melody
+meMA.AposGlory.incipit = me.m01.d10_en_US_goadedes.meMA.AposGlory.incipit
+meMA.AposGlory.text = me.m01.d10_en_US_goadedes.meMA.AposGlory.text
 
 meMA.AposBoth.poet = me.m01.d10_en_US_dedes.meMA.AposBoth.poet
 meMA.AposBoth.mode = me.m01.d10_en_US_dedes.meMA.AposBoth.mode
