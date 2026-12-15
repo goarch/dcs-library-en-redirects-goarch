@@ -119,11 +119,11 @@ meVE.Lity3.melody = me.m01.d17_en_US_goadedes.meVE.Lity3.melody
 meVE.Lity3.incipit = me.m01.d17_en_US_goadedes.meVE.Lity3.incipit
 meVE.Lity3.text = me.m01.d17_en_US_goadedes.meVE.Lity3.text
 
-meVE.Lity4.poet = me.m01.d17_en_US_dedes.meVE.Lity4.poet
-meVE.Lity4.mode = me.m01.d17_en_US_dedes.meVE.Lity4.mode
-meVE.Lity4.melody = me.m01.d17_en_US_dedes.meVE.Lity4.melody
-meVE.Lity4.incipit = me.m01.d17_en_US_oca.meVE.Lity4.incipit
-meVE.Lity4.text = me.m01.d17_en_US_oca.meVE.Lity4.text
+meVE.Lity4.poet = me.m01.d17_en_US_goadedes.meVE.Lity4.poet
+meVE.Lity4.mode = me.m01.d17_en_US_goadedes.meVE.Lity4.mode
+meVE.Lity4.melody = me.m01.d17_en_US_goadedes.meVE.Lity4.melody
+meVE.Lity4.incipit = me.m01.d17_en_US_goadedes.meVE.Lity4.incipit
+meVE.Lity4.text = me.m01.d17_en_US_goadedes.meVE.Lity4.text
 
 meVE.LityGlory.poet = me.m01.d17_en_US_dedes.meVE.LityGlory.poet
 meVE.LityGlory.mode = me.m01.d17_en_US_dedes.meVE.LityGlory.mode
