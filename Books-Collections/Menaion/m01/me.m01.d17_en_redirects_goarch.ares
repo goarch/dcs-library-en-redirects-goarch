@@ -103,21 +103,21 @@ meVE.SticTheotokion.melody = me.m01.d17_en_US_goadedes.meVE.SticTheotokion.melod
 meVE.SticTheotokion.incipit = me.m01.d17_en_US_goadedes.meVE.SticTheotokion.incipit
 meVE.SticTheotokion.text = me.m01.d17_en_US_goadedes.meVE.SticTheotokion.text
 
-meVE.Lity1.poet = me.m01.d17_en_US_dedes.meVE.Lity1.poet
-meVE.Lity1.mode = me.m01.d17_en_US_dedes.meVE.Lity1.mode
-meVE.Lity1.melody = me.m01.d17_en_US_dedes.meVE.Lity1.melody
-meVE.Lity1.incipit = me.m01.d17_en_US_oca.meVE.Lity1.incipit
-meVE.Lity1.text = me.m01.d17_en_US_oca.meVE.Lity1.text
+meVE.Lity1.poet = me.m01.d17_en_US_goadedes.meVE.Lity1.poet
+meVE.Lity1.mode = me.m01.d17_en_US_goadedes.meVE.Lity1.mode
+meVE.Lity1.melody = me.m01.d17_en_US_goadedes.meVE.Lity1.melody
+meVE.Lity1.incipit = me.m01.d17_en_US_goadedes.meVE.Lity1.incipit
+meVE.Lity1.text = me.m01.d17_en_US_goadedes.meVE.Lity1.text
 
-meVE.Lity2.mode = me.m01.d17_en_US_dedes.meVE.Lity2.mode
-meVE.Lity2.melody = me.m01.d17_en_US_dedes.meVE.Lity2.melody
-meVE.Lity2.incipit = me.m01.d17_en_US_oca.meVE.Lity2.incipit
-meVE.Lity2.text = me.m01.d17_en_US_oca.meVE.Lity2.text
+meVE.Lity2.mode = me.m01.d17_en_US_goadedes.meVE.Lity2.mode
+meVE.Lity2.melody = me.m01.d17_en_US_goadedes.meVE.Lity2.melody
+meVE.Lity2.incipit = me.m01.d17_en_US_goadedes.meVE.Lity2.incipit
+meVE.Lity2.text = me.m01.d17_en_US_goadedes.meVE.Lity2.text
 
-meVE.Lity3.mode = me.m01.d17_en_US_dedes.meVE.Lity3.mode
-meVE.Lity3.melody = me.m01.d17_en_US_dedes.meVE.Lity3.melody
-meVE.Lity3.incipit = me.m01.d17_en_US_oca.meVE.Lity3.incipit
-meVE.Lity3.text = me.m01.d17_en_US_oca.meVE.Lity3.text
+meVE.Lity3.mode = me.m01.d17_en_US_goadedes.meVE.Lity3.mode
+meVE.Lity3.melody = me.m01.d17_en_US_goadedes.meVE.Lity3.melody
+meVE.Lity3.incipit = me.m01.d17_en_US_goadedes.meVE.Lity3.incipit
+meVE.Lity3.text = me.m01.d17_en_US_goadedes.meVE.Lity3.text
 
 meVE.Lity4.poet = me.m01.d17_en_US_dedes.meVE.Lity4.poet
 meVE.Lity4.mode = me.m01.d17_en_US_dedes.meVE.Lity4.mode
