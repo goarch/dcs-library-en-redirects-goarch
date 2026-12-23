@@ -55,11 +55,11 @@ meVE.Stichera06.melody = me.m01.d23_en_US_dedes.meVE.Stichera06.melody
 meVE.Stichera06.incipit = me.m01.d23_en_US_dedes.meVE.Stichera06.incipit
 meVE.Stichera06.text = me.m01.d23_en_US_dedes.meVE.Stichera06.text
 
-meVE.SticGlory.poet = me.m01.d23_en_US_dedes.meVE.SticGlory.poet
-meVE.SticGlory.mode = me.m01.d23_en_US_dedes.meVE.SticGlory.mode
-meVE.SticGlory.melody = me.m01.d23_en_US_dedes.meVE.SticGlory.melody
-meVE.SticGlory.incipit = me.m01.d23_en_US_oca.meVE.SticGlory.incipit
-meVE.SticGlory.text = me.m01.d23_en_US_oca.meVE.SticGlory.text
+meVE.SticGlory.poet = me.m01.d23_en_US_goadedes.meVE.SticGlory.poet
+meVE.SticGlory.mode = me.m01.d23_en_US_goadedes.meVE.SticGlory.mode
+meVE.SticGlory.melody = me.m01.d23_en_US_goadedes.meVE.SticGlory.melody
+meVE.SticGlory.incipit = me.m01.d23_en_US_goadedes.meVE.SticGlory.incipit
+meVE.SticGlory.text = me.m01.d23_en_US_goadedes.meVE.SticGlory.text
 
 meVE.SticTheotokion.mode = me.m01.d23_en_US_dedes.meVE.SticTheotokion.mode
 meVE.SticTheotokion.greekmelody = me.m01.d23_en_US_dedes.meVE.SticTheotokion.greekmelody
@@ -73,11 +73,11 @@ meVE.SticStavrotheotokion.melody = me.m01.d23_en_US_goadedes.meVE.SticStavrotheo
 meVE.SticStavrotheotokion.incipit = me.m01.d23_en_US_goadedes.meVE.SticStavrotheotokion.incipit
 meVE.SticStavrotheotokion.text = me.m01.d23_en_US_goadedes.meVE.SticStavrotheotokion.text
 
-meVE.AposGlory.poet = me.m01.d23_en_US_dedes.meVE.AposGlory.poet
-meVE.AposGlory.mode = me.m01.d23_en_US_dedes.meVE.AposGlory.mode
-meVE.AposGlory.melody = me.m01.d23_en_US_dedes.meVE.AposGlory.melody
-meVE.AposGlory.incipit = me.m01.d23_en_US_oca.meVE.AposGlory.incipit
-meVE.AposGlory.text = me.m01.d23_en_US_oca.meVE.AposGlory.text
+meVE.AposGlory.poet = me.m01.d23_en_US_goadedes.meVE.AposGlory.poet
+meVE.AposGlory.mode = me.m01.d23_en_US_goadedes.meVE.AposGlory.mode
+meVE.AposGlory.melody = me.m01.d23_en_US_goadedes.meVE.AposGlory.melody
+meVE.AposGlory.incipit = me.m01.d23_en_US_goadedes.meVE.AposGlory.incipit
+meVE.AposGlory.text = me.m01.d23_en_US_goadedes.meVE.AposGlory.text
 
 meVE.AposTheotokion.mode = me.m01.d23_en_US_dedes.meVE.AposTheotokion.mode
 meVE.AposTheotokion.greekmelody = me.m01.d23_en_US_dedes.meVE.AposTheotokion.greekmelody

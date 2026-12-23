@@ -73,10 +73,10 @@ meVE.SticStavrotheotokion.melody = me.m01.d22_en_US_dedes.meVE.SticStavrotheotok
 meVE.SticStavrotheotokion.incipit = me.m01.d22_en_US_dedes.meVE.SticStavrotheotokion.incipit
 meVE.SticStavrotheotokion.text = me.m01.d22_en_US_dedes.meVE.SticStavrotheotokion.text
 
-meVE.Aposticha4.mode = me.m01.d22_en_US_dedes.meVE.Aposticha4.mode
-meVE.Aposticha4.melody = me.m01.d22_en_US_dedes.meVE.Aposticha4.melody
-meVE.Aposticha4.incipit = me.m01.d22_en_US_oca.meVE.Aposticha4.incipit
-meVE.Aposticha4.text = me.m01.d22_en_US_oca.meVE.Aposticha4.text
+meVE.Aposticha4.mode = me.m01.d22_en_US_goadedes.meVE.Aposticha4.mode
+meVE.Aposticha4.melody = me.m01.d22_en_US_goadedes.meVE.Aposticha4.melody
+meVE.Aposticha4.incipit = me.m01.d22_en_US_goadedes.meVE.Aposticha4.incipit
+meVE.Aposticha4.text = me.m01.d22_en_US_goadedes.meVE.Aposticha4.text
 
 meVE.AposGlory.mode = me.m01.d22_en_US_dedes.meVE.AposGlory.mode
 meVE.AposGlory.melody = me.m01.d22_en_US_dedes.meVE.AposGlory.melody
@@ -491,11 +491,11 @@ meMA.Aposticha4.melody = me.m01.d22_en_US_dedes.meMA.Aposticha4.melody
 meMA.Aposticha4.incipit = me.m01.d22_en_US_dedes.meMA.Aposticha4.incipit
 meMA.Aposticha4.text = me.m01.d22_en_US_dedes.meMA.Aposticha4.text
 
-meMA.AposGlory.poet = me.m01.d22_en_US_dedes.meMA.AposGlory.poet
-meMA.AposGlory.mode = me.m01.d22_en_US_dedes.meMA.AposGlory.mode
-meMA.AposGlory.melody = me.m01.d22_en_US_dedes.meMA.AposGlory.melody
-meMA.AposGlory.incipit = me.m01.d22_en_US_oca.meMA.AposGlory.incipit
-meMA.AposGlory.text = me.m01.d22_en_US_oca.meMA.AposGlory.text
+meMA.AposGlory.poet = me.m01.d22_en_US_goadedes.meMA.AposGlory.poet
+meMA.AposGlory.mode = me.m01.d22_en_US_goadedes.meMA.AposGlory.mode
+meMA.AposGlory.melody = me.m01.d22_en_US_goadedes.meMA.AposGlory.melody
+meMA.AposGlory.incipit = me.m01.d22_en_US_goadedes.meMA.AposGlory.incipit
+meMA.AposGlory.text = me.m01.d22_en_US_goadedes.meMA.AposGlory.text
 
 meMA.AposTheotokion.mode = me.m01.d22_en_US_goadedes.meMA.AposTheotokion.mode
 meMA.AposTheotokion.greekmelody = me.m01.d22_en_US_goadedes.meMA.AposTheotokion.greekmelody
